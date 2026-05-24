@@ -1,0 +1,4 @@
+org/apache/karaf/examples/blueprint/client/Display$BookingDisplayThread.class
+org/apache/karaf/examples/blueprint/client/Display.class
+org/apache/karaf/examples/blueprint/client/ClientService.class
+org/apache/karaf/examples/blueprint/client/ClientServiceImpl.class

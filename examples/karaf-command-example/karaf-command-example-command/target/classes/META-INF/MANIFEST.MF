@@ -1,0 +1,32 @@
+Manifest-Version: 1.0
+Build-Jdk-Spec: 11
+Bundle-Description: The Apache Software Foundation provides support for 
+ the Apache community of open-source software projects.    The Apache pr
+ ojects are characterized by a collaborative, consensus based developmen
+ t process, an open and    pragmatic software license, and a desire to c
+ reate high quality software that leads the way in its field.    We cons
+ ider ourselves not simply a group of projects sharing a server, but rat
+ her a community of developers    and users.
+Bundle-DocURL: http://karaf.apache.org/
+Bundle-License: https://www.apache.org/licenses/LICENSE-2.0.txt
+Bundle-ManifestVersion: 2
+Bundle-Name: Apache Karaf :: Examples :: Shell Command :: Command
+Bundle-SymbolicName: org.apache.karaf.examples.karaf-command-example-com
+ mand
+Bundle-Vendor: The Apache Software Foundation
+Bundle-Version: 4.4.0.SNAPSHOT
+Export-Package: org.apache.karaf.examples.command.command;uses:="org.apa
+ che.karaf.shell.api.action,org.apache.karaf.shell.api.action.lifecycle"
+ ;version="4.4.0",org.apache.karaf.examples.command.completers;uses:="or
+ g.apache.karaf.shell.api.action.lifecycle,org.apache.karaf.shell.api.co
+ nsole";version="4.4.0"
+Import-Package: org.apache.karaf.examples.command.api;version="[1.0,2)",
+ org.apache.karaf.shell.api.action;version="[4,5)",org.apache.karaf.shel
+ l.api.action.lifecycle;version="[4,5)",org.apache.karaf.shell.api.conso
+ le;version="[4,5)",org.apache.karaf.shell.support.completers;version="[
+ 4,5)",org.apache.karaf.shell.support.table;version="[4,5)",org.apache.k
+ araf.examples.command.completers,org.osgi.framework,org.osgi.service.cm
+ ,org.slf4j;version="[1.7,2)"
+Karaf-Commands: org.apache.karaf.examples.command.command,org.apache.kar
+ af.examples.command.completers
+Require-Capability: osgi.ee;filter:="(&(osgi.ee=JavaSE)(version=1.8))"

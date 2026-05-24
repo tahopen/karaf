@@ -1,0 +1,15 @@
+Manifest-Version: 1.0
+Bnd-LastModified: 1779578498828
+Build-Jdk-Spec: 11
+Bundle-Activator: org.apache.karaf.archetype.it.Activator
+Bundle-Description: bundle OSGi bundle project.
+Bundle-ManifestVersion: 2
+Bundle-Name: bundle Bundle
+Bundle-SymbolicName: bundle
+Bundle-Version: 1.0.0.SNAPSHOT
+Created-By: Apache Maven Bundle Plugin 5.1.4
+Export-Package: org.apache.karaf.archetype.it;version="1.0.0.SNAPSHOT";u
+ ses:="org.osgi.framework"
+Import-Package: org.osgi.framework;version="[1.10,2)"
+Require-Capability: osgi.ee;filter:="(&(osgi.ee=JavaSE)(version=1.8))"
+Tool: Bnd-5.1.1.202006162103

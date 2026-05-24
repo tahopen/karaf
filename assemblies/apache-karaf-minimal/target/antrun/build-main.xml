@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="maven-antrun-" default="main">
+  <target name="main">
+    <delete dir="/home/marcio/projetos/karaf/assemblies/apache-karaf-minimal/target/assembly/system/org/eclipse" />
+    <delete dir="/home/marcio/projetos/karaf/assemblies/apache-karaf-minimal/target/assembly/system/org/ops4j/pax/logging/pax-logging-logback" />
+  </target>
+</project>

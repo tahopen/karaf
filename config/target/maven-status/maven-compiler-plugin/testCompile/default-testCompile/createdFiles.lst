@@ -1,0 +1,6 @@
+org/apache/karaf/config/core/impl/KarafConfigurationPluginTest.class
+org/apache/karaf/config/command/UpdateCommandTest.class
+org/apache/karaf/config/core/impl/ConfigMBeanImplTest.class
+org/apache/karaf/config/command/EditCommandTest.class
+org/apache/karaf/config/command/MockCommandSession.class
+org/apache/karaf/config/core/impl/JsonConfigInstallerTest.class

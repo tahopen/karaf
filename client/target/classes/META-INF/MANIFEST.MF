@@ -1,0 +1,36 @@
+Manifest-Version: 1.0
+Automatic-Module-Name: org.jline
+Build-Jdk-Spec: 11
+Bundle-Description: Shell client bundle for Apache Karaf.
+Bundle-DocURL: http://karaf.apache.org/
+Bundle-License: https://www.apache.org/licenses/LICENSE-2.0.txt
+Bundle-ManifestVersion: 2
+Bundle-Name: Apache Karaf Shell Client
+Bundle-SymbolicName: org.apache.karaf.client
+Bundle-Vendor: The Apache Software Foundation
+Bundle-Version: 4.4.0.SNAPSHOT
+Export-Package: org.apache.karaf.client;version="4.4.0"
+Import-Package: com.sun.jna;resolution:=optional;version="[5.9,6)",com.s
+ un.jna.ptr;resolution:=optional;version="[5.9,6)",com.sun.jna.win32;res
+ olution:=optional;version="[5.9,6)",javax.annotation;resolution:=option
+ al;version="[3.0,4)",org.apache.sshd.client;resolution:=optional,org.ap
+ ache.sshd.client.auth.keyboard;resolution:=optional,org.apache.sshd.cli
+ ent.channel;resolution:=optional,org.apache.sshd.client.future;resoluti
+ on:=optional,org.apache.sshd.client.session;resolution:=optional,org.ap
+ ache.sshd.common;resolution:=optional,org.apache.sshd.common.channel;re
+ solution:=optional,org.apache.sshd.common.config.keys;resolution:=optio
+ nal,org.apache.sshd.common.keyprovider;resolution:=optional,org.apache.
+ sshd.common.session;resolution:=optional,org.apache.sshd.common.util.io
+ ;resolution:=optional,org.apache.sshd.scp.server;resolution:=optional;v
+ ersion="[2.7,3)",org.apache.sshd.server;resolution:=optional,org.apache
+ .sshd.server.channel;resolution:=optional,org.apache.sshd.server.comman
+ d;resolution:=optional,org.apache.sshd.server.keyprovider;resolution:=o
+ ptional,org.apache.sshd.server.session;resolution:=optional,org.apache.
+ sshd.server.shell;resolution:=optional,org.apache.sshd.sftp.server;reso
+ lution:=optional;version="[2.7,3)",org.fusesource.jansi;resolution:=opt
+ ional;version="[1.12,3)",org.fusesource.jansi.internal;resolution:=opti
+ onal;version="[1.6,3)",org.mozilla.universalchardet;resolution:=optiona
+ l,sun.misc
+Main-Class: org.apache.karaf.client.Main
+Originally-Created-By: Apache Maven Bundle Plugin
+Require-Capability: osgi.ee;filter:="(&(osgi.ee=JavaSE)(version=1.8))"

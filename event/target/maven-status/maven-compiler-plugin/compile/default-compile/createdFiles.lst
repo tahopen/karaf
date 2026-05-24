@@ -1,0 +1,7 @@
+org/apache/karaf/event/service/Activator.class
+org/apache/karaf/event/command/EventDisplayCommand.class
+org/apache/karaf/event/service/EventCollector.class
+org/apache/karaf/event/service/TopicPredicate.class
+org/apache/karaf/event/command/EventPrinter.class
+org/apache/karaf/event/command/EventTailCommand.class
+org/apache/karaf/event/command/EventSendCommand.class

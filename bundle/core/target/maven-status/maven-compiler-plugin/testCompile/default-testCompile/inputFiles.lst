@@ -1,0 +1,4 @@
+/home/marcio/projetos/karaf/bundle/core/src/test/java/org/apache/karaf/bundle/command/bundletree/TreeTest.java
+/home/marcio/projetos/karaf/bundle/core/src/test/java/org/apache/karaf/bundle/core/internal/MavenConfigServiceTest.java
+/home/marcio/projetos/karaf/bundle/core/src/test/java/org/apache/karaf/bundle/command/TestBundleFactory.java
+/home/marcio/projetos/karaf/bundle/core/src/test/java/org/apache/karaf/bundle/command/ListServicesTest.java

@@ -1,0 +1,19 @@
+// ------------------------------------------------------------------
+// Transitive dependencies of this project determined from the
+// maven pom organized by organization.
+// ------------------------------------------------------------------
+
+Apache Karaf :: Examples :: Configuration :: Managed
+
+
+From: 'OSGi Alliance' (https://www.osgi.org/)
+  - org.osgi:org.osgi.service.cm (https://www.osgi.org/) org.osgi:org.osgi.service.cm:jar:1.6.0
+    License: Apache-2.0  (http://www.apache.org/licenses/LICENSE-2.0)
+  - org.osgi:osgi.annotation (https://www.osgi.org/) org.osgi:osgi.annotation:jar:8.0.0
+    License: Apache-2.0  (https://www.apache.org/licenses/LICENSE-2.0)
+  - org.osgi:osgi.core (https://www.osgi.org/) org.osgi:osgi.core:jar:8.0.0
+    License: Apache-2.0  (https://www.apache.org/licenses/LICENSE-2.0)
+
+
+
+

@@ -1,0 +1,4 @@
+org/apache/karaf/examples/jaas/app/SecuredService.class
+org/apache/karaf/examples/jaas/app/JaasExampleCommand.class
+org/apache/karaf/examples/jaas/app/SecuredServiceImpl.class
+org/apache/karaf/examples/jaas/app/package-info.class

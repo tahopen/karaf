@@ -1,0 +1,18 @@
+Manifest-Version: 1.0
+Build-Jdk-Spec: 11
+Bundle-Description: Diagnostic Core implementation
+Bundle-DocURL: http://karaf.apache.org/
+Bundle-License: https://www.apache.org/licenses/LICENSE-2.0.txt
+Bundle-ManifestVersion: 2
+Bundle-Name: Apache Karaf :: Diagnostic :: Boot
+Bundle-SymbolicName: org.apache.karaf.diagnostic.boot
+Bundle-Vendor: The Apache Software Foundation
+Bundle-Version: 4.4.0.SNAPSHOT
+Export-Package: org.apache.karaf.diagnostic.core;uses:="org.osgi.framewo
+ rk";version="4.4.0",org.apache.karaf.diagnostic.core.common;uses:="org.
+ apache.karaf.diagnostic.core";version="4.4.0"
+Import-Package: com.sun.management;resolution:=optional,sun.misc;resolut
+ ion:=optional,org.osgi.framework;version="[1,3)",javax.management,org.a
+ pache.karaf.diagnostic.core.common
+Karaf-Activator: org.apache.karaf.diagnostic.core.internal.Activator
+Require-Capability: osgi.ee;filter:="(&(osgi.ee=JavaSE)(version=1.8))"

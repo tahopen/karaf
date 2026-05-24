@@ -1,0 +1,36 @@
+[INFO] Error stacktraces are turned on.
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< archetype.it:feature >------------------------
+[INFO] Building feature-feature 1.0-SNAPSHOT
+[INFO] ------------------------------[ feature ]-------------------------------
+[INFO] 
+[INFO] --- maven-clean-plugin:2.5:clean (default-clean) @ feature ---
+[INFO] 
+[INFO] --- karaf-maven-plugin:4.4.0-SNAPSHOT:features-generate-descriptor (default-features-generate-descriptor) @ feature ---
+[WARNING] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[INFO] Generation not enabled
+[INFO] Attaching artifact
+[INFO] 
+[INFO] --- karaf-maven-plugin:4.4.0-SNAPSHOT:verify (default-verify) @ feature ---
+[INFO] Using repositories: https://repo.maven.apache.org/maven2@id=central
+[INFO] Features verified: 0, failures: 0, ignored: 0, skipped: 0
+[INFO] 
+[INFO] --- maven-install-plugin:3.1.4:install (default-install) @ feature ---
+[INFO] Installing /home/marcio/projetos/karaf/archetypes/feature/target/test-classes/projects/feature/project/feature/pom.xml to /home/marcio/.m2/repository/archetype/it/feature/1.0-SNAPSHOT/feature-1.0-SNAPSHOT.pom
+[INFO] Installing /home/marcio/projetos/karaf/archetypes/feature/target/test-classes/projects/feature/project/feature/target/feature/feature.xml to /home/marcio/.m2/repository/archetype/it/feature/1.0-SNAPSHOT/feature-1.0-SNAPSHOT-features.xml
+[INFO] 
+[INFO] --- karaf-maven-plugin:4.4.0-SNAPSHOT:features-generate-descriptor (default-features-generate-descriptor) @ feature ---
+[WARNING] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[INFO] Generation not enabled
+[INFO] Attaching artifact
+[INFO] 
+[INFO] --- karaf-maven-plugin:4.4.0-SNAPSHOT:verify (default-verify) @ feature ---
+[INFO] Using repositories: https://repo.maven.apache.org/maven2@id=central
+[INFO] Features verified: 0, failures: 0, ignored: 0, skipped: 0
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.419 s
+[INFO] Finished at: 2026-05-23T20:21:30-03:00
+[INFO] ------------------------------------------------------------------------

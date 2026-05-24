@@ -1,0 +1,33 @@
+Manifest-Version: 1.0
+Build-Jdk-Spec: 11
+Bundle-Description: The Apache Software Foundation provides support for 
+ the Apache community of open-source software projects.    The Apache pr
+ ojects are characterized by a collaborative, consensus based developmen
+ t process, an open and    pragmatic software license, and a desire to c
+ reate high quality software that leads the way in its field.    We cons
+ ider ourselves not simply a group of projects sharing a server, but rat
+ her a community of developers    and users.
+Bundle-DocURL: http://karaf.apache.org/
+Bundle-License: https://www.apache.org/licenses/LICENSE-2.0.txt
+Bundle-ManifestVersion: 2
+Bundle-Name: Apache Karaf :: Examples :: JAAS :: App
+Bundle-SymbolicName: org.apache.karaf.examples.karaf-jaas-example-app
+Bundle-Vendor: The Apache Software Foundation
+Bundle-Version: 4.4.0.SNAPSHOT
+Export-Package: org.apache.karaf.examples.jaas.app;uses:="org.apache.kar
+ af.shell.api.action,org.apache.karaf.shell.api.action.lifecycle";versio
+ n="4.4.0"
+Import-Package: javax.security.auth,javax.security.auth.callback,javax.s
+ ecurity.auth.login,org.apache.karaf.examples.jaas.app,org.apache.karaf.
+ shell.api.action;version="[4.4,5)",org.apache.karaf.shell.api.action.li
+ fecycle;version="[4.4,5)",org.osgi.framework;version="[1.10,2)",org.osg
+ i.service.cm,org.slf4j;version="[1.7,2)"
+Karaf-Commands: org.apache.karaf.examples.jaas.app
+Provide-Capability: osgi.service;objectClass:List<String>="org.apache.ka
+ raf.examples.jaas.app.SecuredService";uses:="org.apache.karaf.examples.
+ jaas.app"
+Require-Capability: osgi.extender;filter:="(&(osgi.extender=osgi.compone
+ nt)(version>=1.4.0)(!(version>=2.0.0)))",osgi.ee;filter:="(&(osgi.ee=Ja
+ vaSE)(version=1.8))"
+Service-Component: OSGI-INF/org.apache.karaf.examples.jaas.app.SecuredSe
+ rviceImpl.xml

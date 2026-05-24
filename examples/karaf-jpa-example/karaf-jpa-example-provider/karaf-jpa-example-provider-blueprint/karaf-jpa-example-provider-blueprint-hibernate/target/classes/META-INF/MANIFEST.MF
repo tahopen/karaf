@@ -1,0 +1,48 @@
+Manifest-Version: 1.0
+Build-Jdk-Spec: 11
+Bundle-Blueprint: OSGI-INF/blueprint/blueprint.xml
+Bundle-Description: The Apache Software Foundation provides support for 
+ the Apache community of open-source software projects.    The Apache pr
+ ojects are characterized by a collaborative, consensus based developmen
+ t process, an open and    pragmatic software license, and a desire to c
+ reate high quality software that leads the way in its field.    We cons
+ ider ourselves not simply a group of projects sharing a server, but rat
+ her a community of developers    and users.
+Bundle-DocURL: http://karaf.apache.org/
+Bundle-License: https://www.apache.org/licenses/LICENSE-2.0.txt
+Bundle-ManifestVersion: 2
+Bundle-Name: Apache Karaf :: Examples :: JPA :: Provider :: Blueprint ::
+  Hibernate
+Bundle-SymbolicName: org.apache.karaf.examples.karaf-jpa-example-provide
+ r-blueprint-hibernate
+Bundle-Vendor: The Apache Software Foundation
+Bundle-Version: 4.4.0.SNAPSHOT
+DynamicImport-Package: org.hibernate.proxy,javassist.util.proxy
+Export-Package: org.apache.karaf.examples.jpa.provider.blueprint.hiberna
+ te;uses:="javax.persistence,javax.transaction,org.apache.karaf.examples
+ .jpa";version="4.4.0"
+Export-Service: org.apache.karaf.examples.jpa.BookingService;osgi.servic
+ e.blueprint.compname=bookingService
+Import-Package: javax.persistence;version="[2,3)",javax.transaction;vers
+ ion="[1.2,2)",org.apache.karaf.examples.jpa;version="[4.4,5)",org.osgi.
+ service.blueprint;version="[1.0.0,2.0.0)",org.hibernate.proxy;resolutio
+ n:=optional,javassist.util.proxy;resolution:=optional
+Import-Service: org.apache.aries.blueprint.NamespaceHandler;filter=(osgi
+ .service.blueprint.namespace=http://aries.apache.org/xmlns/transactions
+ /v1.2.0),org.apache.aries.blueprint.NamespaceHandler;filter=(osgi.servi
+ ce.blueprint.namespace=http://aries.apache.org/xmlns/jpa/v2.0.0)
+Meta-Persistence: META-INF/persistence.xml
+Provide-Capability: osgi.service;effective:=active;objectClass="javax.pe
+ rsistence.EntityManager";osgi.unit.name=booking-hibernate,osgi.service;
+ effective:=active;objectClass="javax.persistence.EntityManagerFactory";
+ osgi.unit.name=booking-hibernate,osgi.service;effective:=active;objectC
+ lass="org.apache.aries.jpa.template.JpaTemplate";osgi.unit.name=booking
+ -hibernate,osgi.service;effective:=active;objectClass="org.apache.aries
+ .jpa.supplier.EmSupplier";osgi.unit.name=booking-hibernate
+Require-Capability: osgi.extender;osgi.extender="aries.jpa",osgi.service
+ ;effective:=active;objectClass="javax.persistence.spi.PersistenceProvid
+ er";javax.persistence.provider="org.hibernate.jpa.HibernatePersistenceP
+ rovider",osgi.service;effective:=active;objectClass="javax.transaction.
+ TransactionManager",osgi.service;effective:=active;objectClass="javax.s
+ ql.DataSource";filter:="(osgi.jndi.service.name=booking)",osgi.ee;filte
+ r:="(&(osgi.ee=JavaSE)(version=1.8))"

@@ -1,0 +1,4 @@
+org/apache/karaf/examples/command/command/RemoveCommand.class
+org/apache/karaf/examples/command/command/AddCommand.class
+org/apache/karaf/examples/command/command/ListCommand.class
+org/apache/karaf/examples/command/completers/BookingIdCompleter.class

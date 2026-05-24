@@ -1,0 +1,45 @@
+Manifest-Version: 1.0
+Build-Jdk-Spec: 11
+Bundle-Description: The Apache Software Foundation provides support for 
+ the Apache community of open-source software projects.    The Apache pr
+ ojects are characterized by a collaborative, consensus based developmen
+ t process, an open and    pragmatic software license, and a desire to c
+ reate high quality software that leads the way in its field.    We cons
+ ider ourselves not simply a group of projects sharing a server, but rat
+ her a community of developers    and users.
+Bundle-DocURL: http://karaf.apache.org/
+Bundle-License: https://www.apache.org/licenses/LICENSE-2.0.txt
+Bundle-ManifestVersion: 2
+Bundle-Name: Apache Karaf :: Examples :: JPA :: Provider :: Declarative 
+ Service :: OpenJPA
+Bundle-SymbolicName: org.apache.karaf.examples.karaf-jpa-example-provide
+ r-ds-openjpa
+Bundle-Vendor: The Apache Software Foundation
+Bundle-Version: 4.4.0.SNAPSHOT
+Export-Package: org.apache.karaf.examples.jpa.provider.ds.openjpa;uses:=
+ "org.apache.karaf.examples.jpa";version="4.4.0"
+Import-Package: javax.persistence;version="[2,3)",org.apache.aries.jpa.t
+ emplate;version="[1.0,2)",org.apache.karaf.examples.jpa;version="[4.4,5
+ )",org.apache.karaf.examples.jpa.provider.ds.openjpa
+Meta-Persistence: META-INF/persistence.xml
+Provide-Capability: osgi.service;objectClass:List<String>="org.apache.ka
+ raf.examples.jpa.BookingService";uses:="org.apache.karaf.examples.jpa",
+ osgi.service;effective:=active;objectClass="javax.persistence.EntityMan
+ ager";osgi.unit.name=booking-openjpa,osgi.service;effective:=active;obj
+ ectClass="javax.persistence.EntityManagerFactory";osgi.unit.name=bookin
+ g-openjpa,osgi.service;effective:=active;objectClass="org.apache.aries.
+ jpa.template.JpaTemplate";osgi.unit.name=booking-openjpa,osgi.service;e
+ ffective:=active;objectClass="org.apache.aries.jpa.supplier.EmSupplier"
+ ;osgi.unit.name=booking-openjpa
+Require-Capability: osgi.service;filter:="(objectClass=org.apache.aries.
+ jpa.template.JpaTemplate)";effective:=active,osgi.extender;osgi.extende
+ r="aries.jpa",osgi.service;effective:=active;objectClass="javax.persist
+ ence.spi.PersistenceProvider";javax.persistence.provider="org.apache.op
+ enjpa.persistence.PersistenceProviderImpl",osgi.service;effective:=acti
+ ve;objectClass="javax.transaction.TransactionManager",osgi.service;effe
+ ctive:=active;objectClass="javax.sql.DataSource";filter:="(osgi.jndi.se
+ rvice.name=booking)",osgi.extender;filter:="(&(osgi.extender=osgi.compo
+ nent)(version>=1.4.0)(!(version>=2.0.0)))",osgi.ee;filter:="(&(osgi.ee=
+ JavaSE)(version=1.8))"
+Service-Component: OSGI-INF/org.apache.karaf.examples.jpa.provider.ds.op
+ enjpa.BookingServiceImpl.xml
