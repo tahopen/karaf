@@ -1,6 +1,0 @@
-/home/marcio/projetos/karaf/event/src/test/java/org/apache/karaf/event/command/EventDisplayCommandTest.java
-/home/marcio/projetos/karaf/event/src/test/java/org/apache/karaf/event/service/TopicPredicateTest.java
-/home/marcio/projetos/karaf/event/src/test/java/org/apache/karaf/event/command/EventSendCommandTest.java
-/home/marcio/projetos/karaf/event/src/test/java/org/apache/karaf/event/command/EventPrinterTest.java
-/home/marcio/projetos/karaf/event/src/test/java/org/apache/karaf/event/command/EventTailCommandTest.java
-/home/marcio/projetos/karaf/event/src/test/java/org/apache/karaf/event/service/EventCollectorTest.java

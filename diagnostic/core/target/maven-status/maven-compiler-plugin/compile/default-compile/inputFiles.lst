@@ -1,7 +1,0 @@
-/home/marcio/projetos/karaf/diagnostic/core/src/main/java/org/apache/karaf/diagnostic/command/DumpCommand.java
-/home/marcio/projetos/karaf/diagnostic/core/src/main/java/org/apache/karaf/diagnostic/internal/Activator.java
-/home/marcio/projetos/karaf/diagnostic/core/src/main/java/org/apache/karaf/diagnostic/management/DiagnosticDumpMBean.java
-/home/marcio/projetos/karaf/diagnostic/core/src/main/java/org/apache/karaf/diagnostic/management/internal/DiagnosticDumpMBeanImpl.java
-/home/marcio/projetos/karaf/diagnostic/core/src/main/java/org/apache/karaf/diagnostic/common/FeaturesDumpProvider.java
-/home/marcio/projetos/karaf/diagnostic/core/src/main/java/org/apache/karaf/diagnostic/common/TextDumpProvider.java
-/home/marcio/projetos/karaf/diagnostic/core/src/main/java/org/apache/karaf/diagnostic/common/LogDumpProvider.java

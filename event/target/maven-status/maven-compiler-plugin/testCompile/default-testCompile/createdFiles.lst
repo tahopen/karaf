@@ -1,6 +1,0 @@
-org/apache/karaf/event/command/EventSendCommandTest.class
-org/apache/karaf/event/service/TopicPredicateTest.class
-org/apache/karaf/event/service/EventCollectorTest.class
-org/apache/karaf/event/command/EventDisplayCommandTest.class
-org/apache/karaf/event/command/EventTailCommandTest.class
-org/apache/karaf/event/command/EventPrinterTest.class

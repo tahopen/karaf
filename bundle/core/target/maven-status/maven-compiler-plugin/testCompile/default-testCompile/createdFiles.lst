@@ -1,4 +1,0 @@
-org/apache/karaf/bundle/command/bundletree/TreeTest.class
-org/apache/karaf/bundle/command/TestBundleFactory.class
-org/apache/karaf/bundle/command/ListServicesTest.class
-org/apache/karaf/bundle/core/internal/MavenConfigServiceTest.class

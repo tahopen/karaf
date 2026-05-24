@@ -1,7 +1,0 @@
-org/apache/karaf/examples/bundle/client/package-info.class
-org/apache/karaf/examples/bundle/client/Activator$1.class
-org/apache/karaf/examples/bundle/client/Display.class
-org/apache/karaf/examples/bundle/client/Activator.class
-org/apache/karaf/examples/bundle/client/ClientService.class
-org/apache/karaf/examples/bundle/client/ClientServiceImpl.class
-org/apache/karaf/examples/bundle/client/Display$BookingDisplayThread.class

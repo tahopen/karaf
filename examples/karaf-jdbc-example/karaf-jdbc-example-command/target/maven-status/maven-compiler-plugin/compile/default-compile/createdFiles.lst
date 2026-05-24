@@ -1,5 +1,0 @@
-org/apache/karaf/examples/jdbc/completers/BookingIdCompleter.class
-org/apache/karaf/examples/jdbc/command/AddCommand.class
-org/apache/karaf/examples/jdbc/command/RemoveCommand.class
-org/apache/karaf/examples/jdbc/command/ListCommand.class
-org/apache/karaf/examples/jdbc/command/GetCommand.class

@@ -1,7 +1,0 @@
-/home/marcio/projetos/karaf/event/src/main/java/org/apache/karaf/event/service/EventCollector.java
-/home/marcio/projetos/karaf/event/src/main/java/org/apache/karaf/event/service/TopicPredicate.java
-/home/marcio/projetos/karaf/event/src/main/java/org/apache/karaf/event/command/EventDisplayCommand.java
-/home/marcio/projetos/karaf/event/src/main/java/org/apache/karaf/event/command/EventTailCommand.java
-/home/marcio/projetos/karaf/event/src/main/java/org/apache/karaf/event/command/EventSendCommand.java
-/home/marcio/projetos/karaf/event/src/main/java/org/apache/karaf/event/service/Activator.java
-/home/marcio/projetos/karaf/event/src/main/java/org/apache/karaf/event/command/EventPrinter.java

@@ -1,4 +1,0 @@
-org/apache/karaf/audit/TestPerf.class
-org/apache/karaf/audit/logger/EventLoggerTest.class
-org/apache/karaf/audit/MapEvent.class
-org/apache/karaf/audit/util/FastDateFormatTest.class
